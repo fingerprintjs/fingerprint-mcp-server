@@ -432,6 +432,9 @@ func SearchEventInputToRequest(input *SearchEventInput) (fingerprint.SearchEvent
 	if input.ActiveCall != nil {
 		req = req.ActiveCall(*input.ActiveCall)
 	}
+	if input.CompromisedDeviceIntegrity != nil {
+		req = req.CompromisedDeviceIntegrity(*input.CompromisedDeviceIntegrity)
+	}
 	if len(input.Source) > 0 {
 		req = req.Source(toEnumSlice[fingerprint.SearchEventsSource](input.Source))
 	}

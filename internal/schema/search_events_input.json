@@ -120,6 +120,10 @@
       "description": "Filter events by Cloned App Detection result.\n\u003e Note: When using this parameter, only events with the `cloned_app` property set to `true` or `false` are returned. Events without a `cloned_app` Smart Signal result are left out of the response.\n",
       "type": "boolean"
     },
+    "compromised_device_integrity": {
+      "description": "Filter events by Compromised Device Integrity result on Android devices.\n\n\u003e Note: When using this parameter, only events with the `compromised_device_integrity` property set to `true` or `false` are returned. Events without a `compromised_device_integrity` Smart Signal result are left out of the response.\n",
+      "type": "boolean"
+    },
     "developer_tools": {
       "description": "Filter events by Developer Tools detection result.\n\u003e Note: When using this parameter, only events with the `developer_tools` property set to `true` or `false` are returned. Events without a `developer_tools` Smart Signal result are left out of the response.\n",
       "type": "boolean"
@@ -290,7 +294,7 @@
       "type": "string"
     },
     "simulator": {
-      "description": "Filter events by iOS Simulator Detection result.\n\n\u003e Note: When using this parameter, only events with the `simulator` property set to `true` or `false` are returned. Events without a `simulator` Smart Signal result are left out of the response.\n",
+      "description": "Filter events by the Simulator Detection result (native iOS SDK and Safari on iOS).\n\n\u003e Note: When using this parameter, only events with the `simulator` property set to `true` or `false` are returned. Events without a `simulator` Smart Signal result are left out of the response.\n",
       "type": "boolean"
     },
     "source": {

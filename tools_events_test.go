@@ -218,11 +218,13 @@ func TestSearchEventInputToRequest_MobileSignalsForwarded(t *testing.T) {
 		IncrementalIdentificationStatus: "completed",
 		Simulator:                       &yes,
 		ActiveCall:                      &yes,
+		CompromisedDeviceIntegrity:      &yes,
 	}
 	want := fingerprint.NewSearchEventsRequest().
 		IncrementalIdentificationStatus(fingerprint.SearchEventsIncrementalIdentificationStatusCompleted).
 		Simulator(true).
-		ActiveCall(true)
+		ActiveCall(true).
+		CompromisedDeviceIntegrity(true)
 	got, err := schema.SearchEventInputToRequest(&input)
 	if err != nil {
 		t.Fatalf("SearchEventInputToRequest: %v", err)
